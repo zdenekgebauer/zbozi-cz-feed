@@ -1,0 +1,39 @@
+[
+  {
+    "id": 1,
+    "name": "Elektronika",
+    "children": [
+      {
+        "id": 11,
+        "name": "Mobilní telefony",
+        "categoryText": " Elektronika | Mobilní telefony "
+      },
+      "not a node",
+      {
+        "id": 12,
+        "name": "Příslušenství",
+        "children": [
+          {
+            "id": 121,
+            "name": "Nabíječky",
+            "categoryText": "Elektronika | Příslušenství | Nabíječky"
+          },
+          {
+            "id": "122",
+            "categoryText": "string ID is skipped"
+          },
+          {
+            "id": 123,
+            "categoryText": ["array text is skipped"]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Dům a zahrada",
+    "children": "not a list",
+    "categoryText": "Dům a zahrada"
+  }
+]

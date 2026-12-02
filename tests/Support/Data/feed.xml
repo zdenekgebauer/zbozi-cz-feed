@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SHOP xmlns="http://www.zbozi.cz/ns/offer/1.0">
+  <SHOPITEM>
+    <ITEM_ID>item-1</ITEM_ID>
+    <PRODUCT>Product</PRODUCT>
+    <PRODUCTNAME><![CDATA[Product name]]></PRODUCTNAME>
+    <DESCRIPTION><![CDATA[Description]]></DESCRIPTION>
+    <URL>https://example.org/product</URL>
+    <IMGURL>https://example.org/img.jpg</IMGURL>
+    <IMGURL_ALTERNATIVE>https://example.org/img2.jpg?a=1&amp;b=2</IMGURL_ALTERNATIVE>
+    <IMGURL_ALTERNATIVE>https://example.org/img3.jpg</IMGURL_ALTERNATIVE>
+    <PRICE_VAT>1234.50</PRICE_VAT>
+    <PRICE_BEFORE_DISCOUNT>1500.00</PRICE_BEFORE_DISCOUNT>
+    <DELIVERY_DATE>2026-12-24</DELIVERY_DATE>
+    <DELIVERY>
+      <DELIVERY_ID>PPL</DELIVERY_ID>
+      <DELIVERY_PRICE>99.90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>129.00</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
+      <DELIVERY_PRICE>0.00</DELIVERY_PRICE>
+    </DELIVERY>
+    <CATEGORYTEXT>Elektronika | Mobilní telefony</CATEGORYTEXT>
+    <EAN>8594000000001</EAN>
+    <PRODUCTNO>MPN-1</PRODUCTNO>
+    <MANUFACTURER>Manufacturer &amp; Co.</MANUFACTURER>
+    <PARAM>
+      <PARAM_NAME><![CDATA[weight]]></PARAM_NAME>
+      <VAL><![CDATA[1.5]]></VAL>
+      <UNIT>kg</UNIT>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[color]]></PARAM_NAME>
+      <VAL><![CDATA[red]]></VAL>
+    </PARAM>
+    <ITEMGROUP_ID>group-1</ITEMGROUP_ID>
+    <CONDITION>refurbished</CONDITION>
+    <WARRANTY>24</WARRANTY>
+    <VISIBILITY>1</VISIBILITY>
+    <CUSTOM_LABEL_0><![CDATA[label 0]]></CUSTOM_LABEL_0>
+    <CUSTOM_LABEL_1><![CDATA[label 1]]></CUSTOM_LABEL_1>
+    <CUSTOM_LABEL_3><![CDATA[label 3]]></CUSTOM_LABEL_3>
+    <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
+    <FREE_GIFT_TEXT><![CDATA[mug]]></FREE_GIFT_TEXT>
+    <EXTRA_MESSAGE>free_return</EXTRA_MESSAGE>
+    <SALES_VOUCHER>
+      <CODE>CODE10</CODE>
+      <PRICE_WITH_VOUCHER>1099.00</PRICE_WITH_VOUCHER>
+      <DATE_FROM>2026-01-01</DATE_FROM>
+      <DATE_TO>2026-01-31</DATE_TO>
+      <TEXT><![CDATA[sleva 10 %]]></TEXT>
+    </SALES_VOUCHER>
+    <SALES_VOUCHER>
+      <CODE>FREE</CODE>
+      <PRICE_WITH_VOUCHER>0.00</PRICE_WITH_VOUCHER>
+    </SALES_VOUCHER>
+  </SHOPITEM>
+</SHOP>

@@ -1,0 +1,53 @@
+{
+  "name" : "zdenekgebauer/zbozi-cz-feed",
+  "description" : "Create product XML feed for Zbozi.cz",
+  "type" : "library",
+  "license" : "MIT",
+  "keywords" : [
+    "php",
+    "zbozi.cz",
+    "XML feed"
+  ],
+  "authors" : [
+    {
+      "name" : "Zdenek Gebauer",
+      "email" : "zdenek.gebauer@gmail.com"
+    }
+  ],
+  "minimum-stability" : "stable",
+  "prefer-stable" : true,
+  "config" : {
+    "platform" : {
+      "php" : "8.4"
+    },
+    "preferred-install" : {
+      "*" : "dist"
+    },
+    "allow-plugins" : {
+      "infection/extension-installer" : true
+    }
+  },
+  "require" : {
+    "php" : ">=8.4",
+    "ext-json" : "*",
+    "ext-mbstring" : "*",
+    "ext-xmlwriter" : "*"
+  },
+  "autoload" : {
+    "psr-4" : {
+      "ZdenekGebauer\\ZboziCzFeed\\" : "src/"
+    }
+  },
+  "require-dev" : {
+    "codeception/codeception" : "^5.3",
+    "codeception/module-asserts" : "^3.3",
+    "infection/codeception-adapter" : "^0.4",
+    "infection/infection" : "^0.35",
+    "phpstan/phpstan" : "^2.3",
+    "phpstan/phpstan-deprecation-rules" : "^2.0",
+    "phpstan/phpstan-strict-rules" : "^2.1",
+    "rector/rector" : "^2.9",
+    "shipmonk/composer-dependency-analyser" : "^1.8",
+    "symplify/easy-coding-standard" : "^13.3"
+  }
+}
