@@ -4,7 +4,7 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.0.0] - 2026-12-02
 
 First release as a standalone library. Until now the code was copied into `www/libs/` of the projects that use it.
 
@@ -26,3 +26,5 @@ First release as a standalone library. Until now the code was copied into `www/l
   text was parsed as markup. It is now split across two adjacent CDATA sections, so the text reads back unchanged.
   Affected: every element written as CDATA — `PRODUCTNAME`, `DESCRIPTION`, `PARAM_NAME`, `VAL`, `CUSTOM_LABEL_*`,
   the `*_TEXT` of an extra message and the voucher `TEXT`.
+
+[1.0.0]: https://github.com/zdenekgebauer/zbozi-cz-feed/releases/tag/1.0.0
