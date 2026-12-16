@@ -5,7 +5,7 @@ https://napoveda.sklik.cz/reklamy/xml-feed/specifikace/
 
 ## Requirements
 
-- PHP 8.4 or newer
+- PHP 8.4 or newer, tested on PHP 8.4, 8.5 and 8.6
 - `ext-json`, `ext-mbstring` and `ext-xmlwriter`
 
 No runtime dependencies beyond that.
@@ -136,6 +136,26 @@ Further `InvalidArgumentException`s:
   `ITEM_ID` or the number of parameters
 - Only UTF-8 output
 
+## Development
+
+Local environment runs on [Lando](https://lando.dev/) (Docker, PHP 8.6 + xdebug):
+
+```bash
+lando start                # start the environment
+lando install              # install dependencies
+lando tests                # run the test suite
+lando coverage             # test suite with code coverage
+lando dependency-analyser  # composer.json against the packages and extensions used in src/
+lando ecs                  # coding standards (lando ecs-fix to apply)
+lando infection            # mutation testing, requires 100 % MSI
+lando phpstan              # static analysis, level max
+lando rector               # modernization dry-run (lando rector-fix to apply)
+```
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md).
+
 ## License
 
-MIT, see [LICENSE](LICENSE)
+MIT — see [LICENSE](LICENSE).

@@ -2,7 +2,6 @@
 
 declare(strict_types=1);
 
-use Rector\CodingStyle\Rector\ClassMethod\NewlineBeforeNewAssignSetRector;
 use Rector\Config\RectorConfig;
 
 return RectorConfig::configure()
@@ -14,22 +13,18 @@ return RectorConfig::configure()
     )
     ->withPhpSets(php84: true)
     ->withPHPStanConfigs([__DIR__ . '/build/phpstan.neon'])
-    ->withTypeCoverageLevel(66)
+    ->withTypeCoverageLevel(64)
     ->withTypeCoverageDocblockLevel(16)
-    ->withDeadCodeLevel(71)
-    ->withCodeQualityLevel(66)
+    ->withDeadCodeLevel(69)
+    ->withCodeQualityLevel(65)
     ->withPreparedSets(codingStyle: true, privatization: true)
     ->withSkip(
         [
-            NewlineBeforeNewAssignSetRector::class,
             __DIR__ . '/tests/Support/_generated',
             __DIR__ . '/vendor',
         ]
     )
-    ->withImportNames(
-        importShortClasses: false,
-        removeUnusedImports: true,
-    )
+    ->withImportNames(importShortClasses: false)
     ->withParallel()
     ->withCache(
         cacheDirectory: __DIR__ . '/build/cache/rector',

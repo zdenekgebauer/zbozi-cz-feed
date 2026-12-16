@@ -3,6 +3,7 @@ Thumbs.db
 *.bak
 *.DS_Store
 *.log
+*.tmp
 
 /.idea/
 /.lando.local.yml
